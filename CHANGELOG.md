@@ -1,5 +1,8 @@
 # Changelog for Open Measurement SDK JavaScript clients
 
+## 1.6.12 - 2026-11-02
+- Update version to match iOS SDK and Android SDKs; no changes from 1.6.11
+
 ## 1.6.11 - 2026-10-21
 - Modify VerificationInjector to support running in an Android JavaScriptIsolate.
 - Fix stale element positions due to resize that moves the element without changing its ratio.
