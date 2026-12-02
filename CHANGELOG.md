@@ -1,5 +1,9 @@
 # Changelog for Open Measurement SDK JavaScript clients
 
+## 1.6.13 - 2026-12-02
+- Remove verification frames 1s after session finish and clean up event registry.
+- Updated the deprecated script URL and Chrome driver.
+
 ## 1.6.12 - 2026-11-02
 - Update version to match iOS SDK and Android SDKs; no changes from 1.6.11
 

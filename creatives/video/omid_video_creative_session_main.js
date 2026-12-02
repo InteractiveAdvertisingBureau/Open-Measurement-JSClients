@@ -7,7 +7,7 @@ const omidSession = omidCreativeVideoSession.main([{
     'vendorKey': 'iabtechlab.com-omid',
     'verificationParameters': ''
 }, {
-    'resourceUrl': 'https://s3-us-west-2.amazonaws.com/omsdk-files/js/verification-measurement-script.js',
+    'resourceUrl': 'https://compliance.iabtechnologylab.com/compliance-js/omid-validation-verification-script-v1.js',
     'vendorKey': null,
     'verificationParameters': null
   }]);
