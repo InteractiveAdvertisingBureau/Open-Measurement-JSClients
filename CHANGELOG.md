@@ -1,5 +1,8 @@
 # Changelog for Open Measurement SDK JavaScript clients
 
+## 1.6.14 - 2026-12-16
+- Improve global object access in JavaScriptEngine injection.
+
 ## 1.6.13 - 2026-12-02
 - Remove verification frames 1s after session finish and clean up event registry.
 - Updated the deprecated script URL and Chrome driver.
