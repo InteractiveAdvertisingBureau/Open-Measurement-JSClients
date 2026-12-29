@@ -1,5 +1,8 @@
 # Changelog for Open Measurement SDK JavaScript clients
 
+## 1.6.15 - 2026-12-29
+- Update version to match iOS SDK; no changes from 1.6.14
+
 ## 1.6.14 - 2026-12-16
 - Improve global object access in JavaScriptEngine injection.
 
